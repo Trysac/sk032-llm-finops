@@ -1,0 +1,11 @@
+budgets:
+  - scope: day
+    target: 2026-03-01
+    limit_usd: 0.050000
+    alert_threshold_ratio: 0.80
+    projected_multiplier: 1.00
+  - scope: feature
+    target: chat-assistant
+    limit_usd: 1.000000
+    alert_threshold_ratio: 0.80
+    projected_multiplier: 1.00

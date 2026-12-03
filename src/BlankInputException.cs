@@ -1,26 +1,26 @@
 namespace Trysac.LlmFinops;
 
-/// <summary>The input is empty or holds only whitespace.</summary>
-public sealed class BlankInputException : ArgumentException
+/// <summary>Exception thrown when a required text input is empty or whitespace.</summary>
+public sealed class BlankInputException : LlmFinopsException
 {
-    /// <summary>Creates the exception with the message <c>input is blank</c>.</summary>
+    /// <summary>Initializes a new instance of the <see cref="BlankInputException"/> class.</summary>
     public BlankInputException()
-        : base("input is blank")
+        : base("BLANK_INPUT", "input is blank")
     {
     }
 
-    /// <summary>Creates the exception with a message.</summary>
-    /// <param name="message">The message.</param>
+    /// <summary>Initializes a new instance of the <see cref="BlankInputException"/> class with a custom message.</summary>
+    /// <param name="message">The error message.</param>
     public BlankInputException(string message)
-        : base(message)
+        : base("BLANK_INPUT", message)
     {
     }
 
-    /// <summary>Creates the exception with a message and the exception that caused it.</summary>
-    /// <param name="message">The message.</param>
-    /// <param name="innerException">The cause.</param>
+    /// <summary>Initializes a new instance of the <see cref="BlankInputException"/> class with a custom message and inner exception.</summary>
+    /// <param name="message">The error message.</param>
+    /// <param name="innerException">The underlying cause.</param>
     public BlankInputException(string message, Exception innerException)
-        : base(message, innerException)
+        : base("BLANK_INPUT", message, innerException)
     {
     }
 }
