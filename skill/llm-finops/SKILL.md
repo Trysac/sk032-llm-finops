@@ -1,6 +1,6 @@
 ---
 name: llm-finops
-description: "Analyze LLM usage and cost from exported logs: cache hit rate, batch candidates, model-per-task fit, budgets and alert thresholds, with exact decimal arithmetic."
+description: "Analyze LLM usage and cost from exported logs: cache hit rate, batch candidates, model-per-task fit, budgets and alert thresholds, with exact decimal arithmetic. Use when a team needs to cut or forecast LLM API spend from exported usage logs."
 ---
 
 # LLM FinOps Lite Skill (`llm-finops`)

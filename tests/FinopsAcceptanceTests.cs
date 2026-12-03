@@ -211,7 +211,7 @@ public class FinopsAcceptanceTests
         Assert.True(File.Exists(skillPath));
         var skillText = File.ReadAllText(skillPath);
         Assert.Contains(
-            "description: \"Analyze LLM usage and cost from exported logs: cache hit rate, batch candidates, model-per-task fit, budgets and alert thresholds, with exact decimal arithmetic.\"",
+            "description: \"Analyze LLM usage and cost from exported logs: cache hit rate, batch candidates, model-per-task fit, budgets and alert thresholds, with exact decimal arithmetic. Use when",
             skillText,
             StringComparison.Ordinal);
 
