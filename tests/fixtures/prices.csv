@@ -1,0 +1,4 @@
+model,input_per_million,output_per_million,cached_input_per_million,batch_discount_ratio,effective_date
+gpt-4o,2.50,10.00,1.25,0.50,2026-03-01
+gpt-4o-mini,0.15,0.60,0.075,0.50,2026-03-01
+claude-3-7-sonnet,3.00,15.00,0.30,0.50,2026-03-01

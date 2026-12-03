@@ -1,0 +1,8 @@
+fields:
+  timestamp: ts
+  model: llm_model
+  feature: app_feature
+  input_tokens: prompt_tokens
+  output_tokens: completion_tokens
+  cached_tokens: cache_read_tokens
+  latency_ms: duration_ms

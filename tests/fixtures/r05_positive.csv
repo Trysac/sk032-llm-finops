@@ -1,0 +1,3 @@
+timestamp,model,feature,input_tokens,output_tokens,cached_tokens,latency_ms,prompt_prefix,interactive,attempt,request_id
+2026-03-01T15:00:00Z,gpt-4o-mini,search-rag,1000,200,500,400,rag-v1,true,1,req-501
+2026-03-01T15:00:02Z,gpt-4o-mini,search-rag,1000,200,500,410,rag-v1,true,2,req-501

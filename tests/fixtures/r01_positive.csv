@@ -1,0 +1,4 @@
+timestamp,model,feature,input_tokens,output_tokens,cached_tokens,latency_ms,prompt_prefix,interactive,attempt,request_id
+2026-03-01T10:00:00Z,gpt-4o-mini,doc-qa,2000,150,0,420,sys-prefix-v1,true,1,req-101
+2026-03-01T10:01:00Z,gpt-4o-mini,doc-qa,2000,160,100,410,sys-prefix-v1,true,1,req-102
+2026-03-01T10:02:00Z,gpt-4o-mini,doc-qa,2000,140,0,400,sys-prefix-v1,true,1,req-103
